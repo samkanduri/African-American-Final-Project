@@ -84,7 +84,14 @@ h2 { font-size: clamp(2.7rem, 5vw, 5rem); letter-spacing: -.06em; line-height: 1
 .archive-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.05rem; }
 .archive-grid article { padding: 1.5rem; display: flex; align-items: flex-start; flex-direction: column; background: #fffbf2; border-top: 3px solid #ab5636; }
 .archive-grid h3 { font-size: clamp(1.75rem, 2.8vw, 2.6rem); margin: .65rem 0 .55rem; line-height: 1.05; letter-spacing: -.045em; }
-.archive-grid article > p:not(.eyebrow) { margin-bottom: 1.1rem; }
+.archive-grid article > p:not(.eyebrow, .archive-credit) { margin-bottom: 1.1rem; }
+.archive-scans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; width: 100%; }
+.archive-scans a { display: block; }
+.archive-scans img { aspect-ratio: 2 / 3; object-fit: contain; background: #eee7d7; border: 1px solid var(--line); }
+.archive-scans a:hover img { border-color: var(--rust); }
+.archive-scans figcaption, .archive-credit { font-size: .875rem; line-height: 1.4; }
+.archive-scans figcaption { margin-top: .45rem; font-weight: 650; }
+.archive-credit { margin-top: .75rem; color: #48534a; }
 .archive-grid .text-link { margin-top: auto; }
 .archive-grid .text-link + .text-link { margin-top: .48rem; }
 .about-grid { display: grid; grid-template-columns: 1fr .9fr; gap: clamp(2rem, 7vw, 6.5rem); }
